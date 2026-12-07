@@ -1,59 +1,54 @@
-# ComponentDeepDive
+# Component Deep Dive
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.7.
+An Angular 19 server monitoring and support tickets dashboard application built to explore Angular component architecture, reusable UI controls, content projection, and component communication.
 
-## Development server
+## Technologies Used
 
-To start a local development server, run:
+- **Angular** (`^19.1.0`) & **Angular CLI** (`^19.1.7`)
+- **TypeScript** (`~5.7.2`)
+- **RxJS** (`~7.8.0`)
+- **Zone.js** (`~0.15.0`)
+- **Jasmine** & **Karma** for unit testing
 
-```bash
-ng serve
+## Project Structure
+
+```text
+src/app/
+├── dashboard/
+│   ├── dashboard-item/   # Reusable dashboard card wrapper
+│   ├── server-status/    # Server status indicator widget
+│   ├── traffic/          # Traffic metrics widget
+│   └── tickets/          # Support tickets list, item, and creation form
+├── header/               # Application header
+└── shared/
+    ├── button/           # Reusable button component
+    └── control/          # Reusable form control wrapper
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Getting Started
 
-## Code scaffolding
+1. **Install dependencies:**
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+   ```bash
+   npm install
+   ```
 
-```bash
-ng generate component component-name
-```
+2. **Start the development server:**
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+   ```bash
+   npm start
+   ```
 
-```bash
-ng generate --help
-```
+   Open `http://localhost:4200/` in your browser.
 
-## Building
+3. **Build for production:**
 
-To build the project run:
+   ```bash
+   npm run build
+   ```
 
-```bash
-ng build
-```
+4. **Run unit tests:**
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+   ```bash
+   npm test
+   ```
