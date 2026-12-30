@@ -1,5 +1,7 @@
 # Component Deep Dive
 
+**Live demo:** https://ziadhanii.github.io/component-Deep-Dive/
+
 An Angular 19 server monitoring and support tickets dashboard application built to explore Angular component architecture, reusable UI controls, content projection, and component communication.
 
 ## Technologies Used
