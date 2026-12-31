@@ -8,7 +8,6 @@ import { DashboardItemComponent } from "./dashboard/dashboard-item/dashboard-ite
 @Component({
   selector: 'app-root',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  standalone: true,
   templateUrl: './app.component.html',
   imports: [HeaderComponent, ServerStatusComponent, TrafficComponent, TicketsComponent, DashboardItemComponent],
 })
