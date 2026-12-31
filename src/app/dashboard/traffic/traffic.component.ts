@@ -1,7 +1,8 @@
-import { Component } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 
 @Component({
   selector: 'app-traffic',
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [],
   templateUrl: './traffic.component.html',
   styleUrl: './traffic.component.css'
