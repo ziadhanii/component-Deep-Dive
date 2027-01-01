@@ -27,6 +27,14 @@ src/app/
     └── control/          # Reusable form control wrapper
 ```
 
+## Screenshots
+
+The dashboard, annotated. The image lives in `docs/screenshots`.
+
+| | |
+|:--:|:--:|
+| <img src="docs/screenshots/dashboard.png" alt="One dashboard: server status, a seven-day traffic chart, and a support-ticket form." width="420"> |  |
+
 ## Getting Started
 
 1. **Install dependencies:**
