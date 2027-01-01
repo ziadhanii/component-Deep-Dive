@@ -2,14 +2,14 @@
 
 **Live demo:** https://ziadhanii.github.io/component-Deep-Dive/
 
-An Angular 19 server monitoring and support tickets dashboard application built to explore Angular component architecture, reusable UI controls, content projection, and component communication.
+An Angular 22 server monitoring and support tickets dashboard application built to explore Angular component architecture, reusable UI controls, content projection, and component communication.
 
 ## Technologies Used
 
-- **Angular** (`^19.1.0`) & **Angular CLI** (`^19.1.7`)
-- **TypeScript** (`~5.7.2`)
+- **Angular** (`^22.3.4`) & **Angular CLI** (`^22.3.2`)
+- **TypeScript** (`~6.0.3`)
 - **RxJS** (`~7.8.0`)
-- **Zone.js** (`~0.15.0`)
+- **Zone.js** (`~0.16.4`)
 - **Jasmine** & **Karma** for unit testing
 
 ## Project Structure
